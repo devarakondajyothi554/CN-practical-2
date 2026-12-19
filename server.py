@@ -5,7 +5,8 @@ server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
 # Server IP address and port number
 HOST = "127.0.0.1"
-PORT = 50558
+PORT = 5558
+
 
 
 # Bind socket to address
